@@ -1,6 +1,6 @@
 # ITS Campus Explorer 3D
 
-Starter project final project Grafika Komputer ITS menggunakan Unity 3D.
+Starter project final project Grafika Komputer ITS menggunakan Unity 3D. Proyek ini merupakan aplikasi eksplorasi lingkungan kampus berbasis Unity 3D. Tujuan utama proyek ini adalah membuat lingkungan kampus sederhana yang dapat dijelajahi oleh pengguna menggunakan kamera orang ketiga.
 
 ## Fitur yang disediakan
 - Objek 3D: tiga gedung kampus, pepohonan, bangku, tiang lampu, dan collectible.
